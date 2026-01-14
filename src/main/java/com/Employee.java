@@ -3,7 +3,7 @@ package com;
 public class Employee {
     private int empNo;
     private String empName;
-
+//Code added by Trainer
     public Employee(int empNo, String empName) {
         this.empNo = empNo;
         this.empName = empName;
